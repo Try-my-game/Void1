@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: the-void
+    runtime: docker
+    plan: starter        # paid plan = always on (free plans sleep after ~15 min)
+    healthCheckPath: /
+    autoDeployTrigger: commit
